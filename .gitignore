@@ -1,0 +1,9 @@
+# Скрываем настройки с секретами
+application-local.yml
+application-local.properties
+
+# Стандартные игноры для Java/IntelliJ
+target/
+.idea/
+*.class
+*.iml

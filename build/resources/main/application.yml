@@ -1,0 +1,41 @@
+spring:
+  profiles:
+    active: dev
+  datasource:
+    url: jdbc:postgresql://localhost:5432/oauth2
+    username: odegaa
+    password: admin
+  jpa:
+    hibernate:
+      ddl-auto: create
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+  application:
+    name: oauth2
+  security:
+    oauth2:
+      client:
+        registration:
+          google:
+            client-id: 495154106235-b28t72cm4sms7p5urhdnuiih541uei42.apps.googleusercontent.com
+            client-secret: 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
+  mail:
+    host: sandbox.smtp.mailtrap.io
+    port: 2525
+    username: 3a4174179e7bee
+    password: 905d26f772b92c
+    properties:
+      mail:
+        smtp:
+          auth: true
+        starttls:
+          enable: true
+          required: true
+
+server:
+  port: 8080
+
+
